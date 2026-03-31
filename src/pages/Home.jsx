@@ -94,7 +94,10 @@ export default function Home() {
       {/* FOOTER */}
       <footer className={styles.footer}>
         <span className={styles.footerLeft}>Vijay Ganapathy — Product Designer</span>
-        <span className={styles.footerRight}>Chennai · India · © 2024</span>
+        <div className={styles.footerRight}>
+          <a href="mailto:vijayganapathy@gmail.com" className={styles.footerEmail}>vijayganapathy@gmail.com</a>
+          <span>Chennai · India · © 2024</span>
+        </div>
       </footer>
     </main>
   )
